@@ -1133,7 +1133,7 @@ int main(int argc, char** argv)
     glutInit(&argc, argv);
     glutInitDisplayMode(GLUT_DOUBLE | GLUT_RGBA | GLUT_DEPTH);
     glutInitWindowSize(1000, 600);
-    glutCreateWindow("TABUNG GEPENG FIXED");
+    glutCreateWindow("GRAHA UNESA");
     glutInitWindowPosition(0.0, 0.0);
 
     init();
